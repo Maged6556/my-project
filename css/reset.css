@@ -1,0 +1,34 @@
+@layer reset {
+  /* 1. Use a more-intuitive box-sizing model */
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  /* 2. Remove default margins and padding */
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* 3. Improve media defaults & responsiveness */
+  img, picture, video, canvas, svg {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+  }
+
+  /* 4. Remove built-in form styling where possible */
+  input, button, textarea, select {
+    font: inherit;
+  }
+
+  /* 5. Avoid text overflows */
+  p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+  }
+
+  /* 6. Create a root stacking context (Josh Comeau style) */
+  #root, #__next {
+    isolation: isolate;
+  }
+}
