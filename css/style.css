@@ -446,9 +446,9 @@ body{
 
 /* End Footer */
 
-/* ========================= */
-/* 🔥 Smooth Scroll Button */
-/* ========================= */
+
+/*  Smooth Scroll Button */
+
 .scroll-top {
     position: fixed;
     bottom: 20px;
@@ -467,9 +467,8 @@ body{
     background: #0ea89a;
 }
 
-/* ========================= */
-/* 🔥 Hover Animation Cards */
-/* ========================= */
+/*  Hover Animation Cards */
+
 .portfolio .card {
     transition: 0.4s;
 }
@@ -479,9 +478,9 @@ body{
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 
-/* ========================= */
-/* 🔥 Image Hover Zoom */
-/* ========================= */
+
+/*  Image Hover Zoom */
+
 .portfolio .card img {
     transition: 0.4s;
 }
@@ -490,17 +489,17 @@ body{
     transform: scale(1.1);
 }
 
-/* ========================= */
-/* 🔥 Navbar Blur Effect */
-/* ========================= */
+
+/*  Navbar Blur Effect */
+
 .header.scrolled {
     backdrop-filter: blur(10px);
     background-color: rgba(255,255,255,0.8);
 }
 
-/* ========================= */
-/* 🔥 Button Style عام */
-/* ========================= */
+
+/*  Button Style */
+
 .btn {
     display: inline-block;
     padding: 10px 20px;
@@ -514,9 +513,9 @@ body{
     background: #0ea89a;
 }
 
-/* ========================= */
-/* 🔥 Dark Mode */
-/* ========================= */
+
+/*  Dark Mode */
+
 .dark-mode {
     background-color: #111;
     color: #eee;
@@ -534,9 +533,9 @@ body{
     background-color: #000;
 }
 
-/* ========================= */
-/* 🔥 Fade Animation */
-/* ========================= */
+
+/*  Fade Animation */
+
 .fade-in {
     opacity: 0;
     transform: translateY(30px);
@@ -548,9 +547,8 @@ body{
     transform: translateY(0);
 }
 
-/* ========================= */
-/* 🔥 Icon Hover Effect */
-/* ========================= */
+/*  Icon Hover Effect */
+
 .features .feat i,
 .services .srv i {
     transition: 0.3s;
@@ -561,9 +559,9 @@ body{
     transform: scale(1.2) rotate(5deg);
 }
 
-/* ========================= */
-/* 🔥 Links Underline Animation */
-/* ========================= */
+
+/*  Links Underline Animation */
+
 .header .link ul li a {
     position: relative;
 }
